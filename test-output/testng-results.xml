@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-22T19:51:56 IST" name="Default suite" finished-at="2025-07-22T19:52:28 IST" duration-ms="31496">
+    <groups>
+    </groups>
+    <test started-at="2025-07-22T19:51:56 IST" name="Default test" finished-at="2025-07-22T19:52:28 IST" duration-ms="31496">
+      <class name="scripts.TestCase_07_WishlistTest">
+        <test-method is-config="true" signature="openApp()[pri:0, instance:scripts.TestCase_07_WishlistTest@6a78afa0]" started-at="2025-07-22T19:51:56 IST" name="openApp" finished-at="2025-07-22T19:52:06 IST" duration-ms="9618" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApp -->
+        <test-method signature="addToWishlistTest()[pri:0, instance:scripts.TestCase_07_WishlistTest@6a78afa0]" started-at="2025-07-22T19:52:06 IST" name="addToWishlistTest" finished-at="2025-07-22T19:52:26 IST" duration-ms="20663" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToWishlistTest -->
+        <test-method is-config="true" signature="closeApp()[pri:0, instance:scripts.TestCase_07_WishlistTest@6a78afa0]" started-at="2025-07-22T19:52:26 IST" name="closeApp" finished-at="2025-07-22T19:52:28 IST" duration-ms="1179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+      </class> <!-- scripts.TestCase_07_WishlistTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
